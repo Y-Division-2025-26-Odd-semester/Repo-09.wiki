@@ -67,3 +67,51 @@ It aims to improve material utilization, productivity, and safety in small and m
 | 8 | It should comply with industry standards |
 
 ---
+
+## PROBLEM DEFINITION VERSION 3.1
+
+The **Punching Machine** should be *semi-automatic*, *cost-effective*, and *user-friendly*.  
+It must be *durable*, *require low maintenance*, and have the ability to *produce accurate holes of various shapes and sizes*  
+while ensuring *safety* and *optimized material usage* within industrial standards.
+
+---
+## 3.4 IDENTIFYING CLIENT'S CONSTRAINTS
+
+**Table 4. Constraints**
+
+| S.NO | CONSTRAINTS |
+|------|------------|
+| 1 | The machine should be budget-friendly, costing between ₹15,000 – ₹25,000 |
+| 2 | It should occupy minimal space, ideally less than 1.5 ft × 1.5 ft |
+| 3 | Energy consumption should be low, specifically between 5–20 watts |
+| 4 | It should include operator and child safety features |
+| 5 | The machine should produce minimal noise during operation |
+| 6 | It should be lightweight for easier handling and installation |
+| 7 | Warranty should be approximately 10 years |
+
+**PROBLEM DEFINITION VERSION 3.2**  
+
+The **Punching Machine** should be **semi-automatic, user-friendly, and durable**.  
+It must **take up minimal space** and **optimize energy consumption**. The machine should be **budget-friendly**, produce **low noise**, and be **lightweight**. Additionally, it must **ensure operator safety** and come with a **10-year warranty**.
+
+---
+
+## 3.5 ESTABLISH FUNCTIONS
+
+**Table 5. Functions**
+
+| S.NO | FUNCTION |
+|------|---------|
+| 1 | Create precise holes, slots, and notches in sheets |
+| 2 | Handle different materials (metal and non-metal) |
+| 3 | Control punching operation via sensors and controllers |
+| 4 | Allow adjustment for different hole shapes and sizes |
+| 5 | Minimize material waste and optimize sheet usage |
+| 6 | Provide consistent and automated punching for higher productivity |
+| 7 | Ensure safe operation for the user |
+| 8 | Extend die/tool life through proper lubrication and wear-resistant materials |
+
+**PROBLEM DEFINITION VERSION 3.3**  
+
+The **Punching Machine** should be **semi-automatic, user-friendly, and durable**.  
+It must **create accurate holes of various shapes and sizes**, **handle multiple materials**, and **minimize material waste**. The machine should **allow adjustments for different operations**, provide **consistent automated performance**, and **ensure operator safety**. Additionally, it should **maximize tool life** and comply with **industrial standards**.
