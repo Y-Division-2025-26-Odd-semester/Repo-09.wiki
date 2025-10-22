@@ -1,4 +1,12 @@
-# Punching Machine: Objectives, Functions & Constraints
+# 03. Function Identification
+
+**03. NEED STATEMENT : PUNCHING MACHINE**
+
+---
+
+## --3.1 QUESTION AND ANSWER
+
+**Table 1. Question and Answer**
 
 | Sr. No | Questions | Answers | Objective / Function / Constraint |
 |--------|------------|----------|----------------------------------|
@@ -24,4 +32,3 @@
 | 20 | To improve die life | Use wear-resistant material and proper lubrication to extend tool lifespan | Objective |
 
 ---
-
