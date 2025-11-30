@@ -139,9 +139,8 @@ PART 3
 
 
 
+<img width="685" height="685" alt="Screenshot 2025-11-29 170034 (1)" src="https://github.com/user-attachments/assets/3363c66b-2073-492c-9dc2-239a1552be3d" />
 
-<img width="685" height="685" alt="Screenshot 2025-11-29 170034 (1)" src="https://github.com/user-attachments/assets/6dae0492-1580-4d42-974a-
-4c9511367c6b" />
 
 
 
