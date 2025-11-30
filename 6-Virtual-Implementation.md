@@ -138,32 +138,12 @@ PART 2
 PART 3
 
 
-
-<img width="685" height="685" alt="Screenshot 2025-11-29 170034 (1)" src="https://github.com/user-attachments/assets/3363c66b-2073-492c-9dc2-239a1552be3d" />
-
-
-
-
-PART 4
+<img width="685" height="685" alt="Screenshot 2025-11-29 170034 (1)" src="https://github.com/user-attachments/assets/0b44c215-e7c2-4b70-bb61-2b6bf084b76f" />
 
 
 
 
-<img width="535" height="535" alt="Screenshot 2025-11-29 170057" src="https://github.com/user-attachments/assets/b6f2eaf8-8db9-48c3-8e74-20d65808b29e" />
 
-
-
-PART  5
-
-<img width="535" height="535" alt="Screenshot 2025-11-29 170057" src="https://github.com/user-attachments/assets/74ca6765-f34d-4a9a-971a-1486a32a52f4" 
-/>
-
-
-
-PART  6
-
-
-<img width="535" height="535" alt="Screenshot 2025-11-29 170057 (1)" src="https://github.com/user-attachments/assets/9f89f62a-7462-480c-ab86-9e3f01d4ff1a" />
 
 
 
