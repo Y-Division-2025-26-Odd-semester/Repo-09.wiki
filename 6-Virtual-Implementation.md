@@ -120,6 +120,15 @@ PART 12
 
 
 
+6.2 3D Modelling
+
+
+PART 1
+
+
+
+
+<img width="692" height="692" alt="Screenshot 2025-11-29 170000 (3)" src="https://github.com/user-attachments/assets/f8ba9ee3-de51-4207-9bb9-4d6ad1339f61" />
 
 
 
