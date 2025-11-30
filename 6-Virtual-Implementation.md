@@ -215,6 +215,16 @@ part 11
 
 
 
+Final Model
+
+
+<img width="855" height="708" alt="image" src="https://github.com/user-attachments/assets/cdcf3e70-a470-4638-8b50-1a2c7e5ea51c" />
+
+
+
+
+
+
 
 
 
