@@ -222,7 +222,30 @@ Final Model
 
 
 
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Sl.No | Part Name | Specifications | Quantity
+-- | -- | -- | --
+1 | Arduino Uno / Mega (Controller) | Operating voltage: 5V • Clock: 16 MHz • Digital I/O: 14 pins • PWM: 6 pins • SRAM: 2 KB • EEPROM: 1 KB | 1
+2 | 9g Micro Servo Motor (SG90) | Torque: 1.8 kg/cm • Operating voltage: 4.8–6V • Rotation: 180° • Speed: 0.1 s/60° • Cable: 25 cm | 1
+3 | DC Geared Motor | 12V • Speed: 30–60 RPM • Torque: 3–5 kg-cm • Metal gearbox | 1
+4 | L298N Motor Driver | Dual-channel • 5–35V support • 2A maximum current • Built-in speed control via PWM | 1
+5 | Acrylic Sheet (Body Panels) | 3 mm thickness • Laser-cut panels for frame • Sizes vary (base, walls, covers) | 1 set
+6 | Mini Conveyor Belt Assembly | Rubber belt • Width: 5–6 cm • Rollers: 2 pcs (25–30 mm diameter) | 1
+7 | NEMA 17 Stepper Motor (If dispensing mechanism) | 1.2A per phase • Step angle: 1.8° • Holding torque: 3.2 kg-cm • Shaft: 5 mm | 1
+8 | A4988 / EasyDriver Stepper Driver | Adjustable current control • Input: 6–30V • Microstepping 1/16 | 1
+9 | Power Adapter Supply | 12V DC, 2A • Barrel Jack | 1
+10 | Breadboard | 830-point full-size breadboard | 1
+11 | USB Cable (A to B) | Standard Arduino USB programming cable | 1
+12 | Jumper Wire Pack (M–M) | Length 20–30 cm • Multicolor • Male-Male | 20
+13 | Jumper Wire Pack (M–F) | Length 20–30 cm • Multicolor • Male-Female | 20
+14 | Screws, Nuts, Spacers | M3/M4 assorted kit for mounting acrylic and motors | 1 set
+15 | Shaft + Bearings (if conveyor required) | Steel shaft: 6 mm × 30 cm • Bearings: 608 type (8 mm ID) | 1 set
 
+</body></html><!--EndFragment-->
+</body>
+</html>
 
 
 
