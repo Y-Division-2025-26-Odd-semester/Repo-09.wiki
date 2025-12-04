@@ -226,8 +226,8 @@ BILL OF MATERIALS
 
 | **Sl.No** | **Part Name**                                       | **Specifications**                                                                                     | **Quantity** |
 | --------- | --------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ------------ |
-| **1**     | **Arduino Uno / Mega (Controller)**                 | Operating voltage: 5V • Clock: 16 MHz • Digital I/O: 14 pins • PWM: 6 pins • SRAM: 2 KB • EEPROM: 1 KB | **1**        |
-| **2**     | **9g Micro Servo Motor (SG90)**                     | Torque: 1.8 kg/cm • Operating voltage: 4.8–6V • Rotation: 180° • Speed: 0.1 s/60° • Cable: 25 cm       | **1**        |
+| **1**     | **Arduino Uno **                 | Operating voltage: 5V • Clock: 16 MHz • Digital I/O: 14 pins • PWM: 6 pins • SRAM: 2 KB • EEPROM: 1 KB | **1**        |
+| **2**     | **Servo Motor **                     | Torque: 1.8 kg/cm • Operating voltage: 4.8–6V • Rotation: 180° • Speed: 0.1 s/60° • Cable: 25 cm       | **1**        |
 | **3**     | **DC Geared Motor**                                 | 12V • Speed: 30–60 RPM • Torque: 3–5 kg-cm • Metal gearbox                                             | **1**        |
 | **4**     | **L298N Motor Driver**                              | Dual-channel • 5–35V support • 2A maximum current • Built-in speed control via PWM                     | **1**        |
 | **5**     | **Acrylic Sheet (Body Panels)**                     | 3 mm thickness • Laser-cut panels for frame • Sizes vary (base, walls, covers)                         | **1 set**    |
