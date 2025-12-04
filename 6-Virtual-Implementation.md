@@ -244,6 +244,7 @@ CIRCUIT DIAGRAM
 <img width="1560" height="585" alt="image" src="https://github.com/user-attachments/assets/60d65bd7-4fc2-4e87-afc6-127c5dc0f7c0" />
 
 
+CODE
 
 
 
