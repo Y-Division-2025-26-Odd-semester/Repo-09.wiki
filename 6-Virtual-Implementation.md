@@ -112,6 +112,13 @@ PART 12
 <img width="420" height="518" alt="image" src="https://github.com/user-attachments/assets/97e97431-6845-44d2-8b18-1b17f53973f8" />
 
 
+FINAL MODEL OF 2-D
+
+
+![WhatsApp Image 2025-12-04 at 09 16 45_9d7cb6f8](https://github.com/user-attachments/assets/0f593fb3-df74-4684-bc49-d8e7532d66ed)
+
+
+
 
 
 6.2 3D Modelling
