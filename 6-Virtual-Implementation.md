@@ -232,7 +232,7 @@ BILL OF MATERIALS
 | **4**     | **L298N Motor Driver**                              | Dual-channel • 5–35V support • 2A maximum current • Built-in speed control via PWM                     | **1**        |
 | **5**     | **Acrylic Sheet (Body Panels)**                     | 3 mm thickness • Laser-cut panels for frame • Sizes vary (base, walls, covers)                         | **1 set**    |
 | **6**     | **Mini Conveyor Belt Assembly**                     | Rubber belt • Width: 5–6 cm • Rollers: 2 pcs (25–30 mm diameter)                                       | **1**        |
-| **7**     | **NEMA 17 Stepper Motor (If dispensing mechanism)** | 1.2A per phase • Step angle: 1.8° • Holding torque: 3.2 kg-cm • Shaft: 5 mm                            | **1**        |
+| **7**     | **Stepper Motor** | 1.2A per phase • Step angle: 1.8° • Holding torque: 3.2 kg-cm • Shaft: 5 mm                            | **1**        |
 | **8**     | **A4988 / EasyDriver Stepper Driver**               | Adjustable current control • Input: 6–30V • Microstepping 1/16                                         | **1**        |
 | **9**     | **Power Adapter Supply**                            | 12V DC, 2A • Barrel Jack                                                                               | **1**        |
 | **10**    | **Breadboard**                                      | 830-point full-size breadboard                                                                         | **1**        |
