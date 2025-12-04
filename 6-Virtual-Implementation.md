@@ -221,6 +221,19 @@ Final Model
 <img width="855" height="708" alt="image" src="https://github.com/user-attachments/assets/cdcf3e70-a470-4638-8b50-1a2c7e5ea51c" />
 
 
+
+
+FLOWCHART
+
+
+<img width="593" height="2162" alt="image" src="https://github.com/user-attachments/assets/233ac4d8-54cd-4caf-8147-5732753c38d3" />
+
+
+
+
+
+
+
 BILL OF MATERIALS
 
 
