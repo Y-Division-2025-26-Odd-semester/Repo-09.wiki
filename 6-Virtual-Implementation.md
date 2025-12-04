@@ -247,6 +247,75 @@ CIRCUIT DIAGRAM
 CODE
 
 
+#include <LiquidCrystal.h>
+
+LiquidCrystal lcd(14, 12, 13, 4, 2, 15);
+
+const int relay1 = 26;   // Motor Power
+const int relay2 = 27;   // Motor Direction
+
+const int irSensor = 32;
+const int btn1 = 33;
+const int btn2 = 25;
+
+bool motorRunning = false;
+bool motorDirection = false;
+
+void setup() {
+  lcd.begin(16, 2);  
+  lcd.print("System Starting");
+  delay(1000);
+  lcd.clear();
+
+  pinMode(relay1, OUTPUT);
+  pinMode(relay2, OUTPUT);
+  pinMode(irSensor, INPUT);
+  pinMode(btn1, INPUT_PULLUP);
+  pinMode(btn2, INPUT_PULLUP);
+
+  digitalWrite(relay1, HIGH);
+  digitalWrite(relay2, HIGH);
+
+  lcd.print("Ready...");
+}
+
+void loop() {
+
+  int irVal = digitalRead(irSensor);
+  bool b1 = !digitalRead(btn1);  // Active low
+  bool b2 = !digitalRead(btn2);  // Active low
+
+  if (b1) {
+    motorRunning = !motorRunning;
+    delay(300);
+  }
+  if (b2) {
+    motorDirection = !motorDirection;
+    delay(300);
+  }
+
+  if (irVal == 0) {  
+    motorRunning = false;
+  }
+
+  // Apply motor states
+  digitalWrite(relay1, motorRunning ? LOW : HIGH);      // ACTIVE LOW
+  digitalWrite(relay2, motorDirection ? LOW : HIGH);    // ACTIVE LOW
+
+  lcd.setCursor(0, 0);
+  lcd.print("Motor: ");
+  lcd.print(motorRunning ? "ON " : "OFF");
+
+  lcd.setCursor(0, 1);
+  lcd.print("Dir: ");
+  lcd.print(motorDirection ? "REV " : "FWD ");
+
+  lcd.setCursor(10, 1);
+  lcd.print("IR:");
+  lcd.print(irVal == 0 ? "OBJ" : "CLR");
+
+  delay(100);
+}
 
 
 
