@@ -233,7 +233,7 @@ Final Model
 FLOWCHART
 
 
-<img width="593" height="2162" alt="image" src="https://github.com/user-attachments/assets/233ac4d8-54cd-4caf-8147-5732753c38d3" />
+<img width="551" height="782" alt="Screenshot 2025-12-08 133128" src="https://github.com/user-attachments/assets/4c299400-8ce5-4e97-987d-d968ce276898" />
 
 
 
